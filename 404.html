@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<script>
+(function () {
+	if (!/^https?:$/.test(location.protocol)) return;
+	var path = location.pathname;
+	var story = path.match(/\/stories\/(\d{12}\.html)$/);
+	var book = path.match(/\/books\/([a-z0-9-]+\.html)$/);
+	var target;
+	if (story) target = "../story/" + story[1];
+	else if (book) target = "../book/" + book[1];
+	else if (path.endsWith("/published.html")) target = "book.html";
+	if (target) location.replace(target + location.search + location.hash);
+})();
+</script>
+<script>(function () { if (location.protocol === "file:") return; var p = location.pathname.split("/"); var b = /\.github\.io$/.test(location.hostname) && p.length > 2 ? "/" + p[1] + "/" : "/"; var e = document.createElement("base"); e.href = b; document.head.appendChild(e); })();</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<title>404 · 유월공방</title>
+<link rel="icon" href="resources/favicon.ico">
+<link rel="stylesheet" href="style.css?v=566a9a45f215">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dokdo&amp;text=%EC%9C%A0%EC%9B%94%EA%B3%B5%EB%B0%A9&amp;display=swap">
+
+
+<meta name="robots" content="noindex">
+<meta name="description" content="유월공방: 켈트 덕후 본진">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="유월공방">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://lena-briongloid.com/404.html">
+<meta property="og:title" content="404 · 유월공방">
+<meta property="og:description" content="유월공방: 켈트 덕후 본진">
+<meta property="og:image" content="https://lena-briongloid.com/resources/og/main.jpg">
+<meta property="og:image:width" content="1029">
+<meta property="og:image:height" content="485">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fdfcf8">
+<script src="site.js?v=07b94704f0da"></script>
+<script src="gaelic.js?v=158b6012fae0" defer></script>
+</head>
+<body class="utility">
+<a class="skip" href="#main">본문으로</a>
+
+<div class="sheet">
+  <header class="masthead">
+  <a class="nameplate" href="index.html" aria-label="유월공방 첫 화면">
+    <div class="nameplate-brand">
+      <img class="nameplate-emblem" src="resources/favicon.ico" alt="" width="40" height="40">
+      <span class="nameplate-title">유월공방</span>
+    </div>
+    <span class="signature gaelic">léna@<wbr>brionglóid</span>
+    <span class="motto">켈트 신화는<br> 켈트 덕후에게</span>
+  </a>
+</header>
+<nav class="navigation" aria-label="주 메뉴">			<a href="about.html">소개</a>
+			<a href="book.html">출간 목록</a>
+			<a href="story.html">이야기</a>
+			<a href="encyclopedia.html">켈트 문학 사전</a>
+			<a href="documents.html">자료실</a></nav>
+  <main id="main" tabindex="-1">
+	<section id="notfound">
+		<div class="wrap">
+			<h1>페이지가 존재하지 않습니다!</h1>
+			<p>공사중이거나, 주소가 잘못된 것 같아요.</p>
+			<p><a class="button" href="index.html">메인으로</a></p>
+		</div>
+	</section>
+</main>
+  <footer>
+  <span class="footer-name">愉月工房</span>
+  <div class="footer-details">
+    <nav class="footer-links" aria-label="하단 메뉴">
+      <a href="https://tumblbug.com/u/lena_briongloid" target="_blank" rel="noopener">텀블벅</a>
+      <a href="https://x.com/lena_briongloid" target="_blank" rel="noopener">트위터(X)</a>
+      <a href="mailto:lenabriongloid@gmail.com">lenabriongloid@gmail.com</a>
+      <a href="settings.html">설정</a>
+      <button type="button" class="theme-toggle" aria-label="다크 모드" aria-pressed="false">다크 모드</button>
+    </nav>
+    <p>방문 통계 집계를 위하여 <a href="https://www.goatcounter.com" target="_blank" rel="noopener">GoatCounter</a>를 사용하고 있습니다. 방문자님 개인을 식별하는 정보는 일절 저장하지 않습니다.</p>
+    <p>Copyright 2026. 유월공방(愉月工房, BRIONGLÓID WORKSHOP) All rights reserved.</p>
+  </div>
+  <a href="#">맨 위로 ↑</a>
+</footer>
+</div>
+
+<script data-goatcounter="https://lenabriongloid.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
