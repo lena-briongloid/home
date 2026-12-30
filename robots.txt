@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lena-briongloid.com/sitemap.xml
